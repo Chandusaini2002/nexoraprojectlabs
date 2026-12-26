@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexora Project Labs | School, College &amp; Industrial Projects</title>
+  <meta name="description" content="Nexora Project Labs designs and builds school, college and industrial projects with guidance, demos and documentation.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Set the theme before the page paints, so it never flashes */
+    (function () {
+      var t;
+      try { t = localStorage.getItem('nexora-theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="images/logo-mark.png" alt="">
+    <span class="loader-bar"></span>
+  </div>
+
+  <div class="progress" id="progress"></div>
+
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="Nexora Project Labs home">
+        <img src="images/logo-mark.png" alt="" width="42" height="40">
+        <span class="brand-text"><strong>EXORA</strong><small>PROJECT LABS</small></span>
+      </a>
+      <nav class="menu" id="menu">
+        <a href="#services">Services</a>
+        <a href="#domains">Domains</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch light or dark mode">
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg>
+          <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill reveal">Project design &amp; development studio</p>
+          <h1 class="reveal">We turn ideas into working<br><span class="gradient" id="typed">school projects</span></h1>
+          <p class="lead reveal">From a science exhibition model to an industrial prototype, Nexora Project Labs helps you plan, build and understand your project.</p>
+          <div class="actions reveal">
+            <a href="#contact" class="btn btn-primary">Start your project</a>
+            <a href="#services" class="btn btn-ghost">See what we do</a>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="orbit orbit-1"><i></i></div>
+          <div class="orbit orbit-2"><i></i></div>
+          <img src="images/logo-mark.png" alt="" class="hero-logo">
+          <span class="chip chip-1">&lt;/&gt; Software</span>
+          <span class="chip chip-2">⚡ Electronics</span>
+          <span class="chip chip-3">⚙ Mechanical</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>What we build</h2>
+          <p>Three kinds of projects, one careful way of working.</p>
+        </header>
+        <div class="grid grid-3">
+          <article class="card tilt reveal">
+            <div class="card-icon">🎒</div>
+            <h3>School Projects</h3>
+            <p>Simple, clear models that students can explain with confidence.</p>
+            <ul><li>Science exhibition models</li><li>Working and static models</li><li>Basic robotics kits</li></ul>
+          </article>
+          <article class="card tilt reveal">
+            <div class="card-icon">🎓</div>
+            <h3>College Projects</h3>
+            <p>Mini and major project support, with the concepts taught along the way.</p>
+            <ul><li>Hardware and software builds</li><li>Code and circuit walkthroughs</li><li>Documentation guidance</li></ul>
+          </article>
+          <article class="card tilt reveal">
+            <div class="card-icon">🏭</div>
+            <h3>Industrial Projects</h3>
+            <p>Practical prototypes and automation for real workplace problems.</p>
+            <ul><li>Proof-of-concept prototypes</li><li>Monitoring and automation</li><li>Testing and handover</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="domains">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Domains we work in</h2>
+          <p>Have something different in mind? Ask us.</p>
+        </header>
+        <div class="tags reveal">
+          <span>Internet of Things</span><span>Arduino</span><span>Raspberry Pi</span><span>Robotics</span>
+          <span>Embedded Systems</span><span>AI &amp; Machine Learning</span><span>Web Development</span>
+          <span>Mobile Apps</span><span>Electrical</span><span>Mechanical</span><span>Automation</span><span>3D Printing</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>How a project moves</h2>
+          <p>You know where things stand at every step.</p>
+        </header>
+        <ol class="steps">
+          <li class="reveal"><b>1</b><h3>Share your idea</h3><p>Tell us the topic, deadline and budget.</p></li>
+          <li class="reveal"><b>2</b><h3>Plan</h3><p>We agree on scope, parts and price.</p></li>
+          <li class="reveal"><b>3</b><h3>Build &amp; test</h3><p>We develop it and share progress with you.</p></li>
+          <li class="reveal"><b>4</b><h3>Demo &amp; handover</h3><p>We show how it works and answer your questions.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container grid grid-4">
+        <div class="feature reveal"><h3>Built to work</h3><p>Every project is tested before handover.</p></div>
+        <div class="feature reveal"><h3>Easy to understand</h3><p>We explain the logic, not just deliver the box.</p></div>
+        <div class="feature reveal"><h3>Clear pricing</h3><p>Cost is agreed before work begins.</p></div>
+        <div class="feature reveal"><h3>On schedule</h3><p>Timelines are planned around your submission date.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <header class="section-head reveal"><h2>Common questions</h2></header>
+        <details class="reveal"><summary>Can you build a project from my own idea?</summary><p>Yes. Send us the idea and we will check what is practical for your time and budget.</p></details>
+        <details class="reveal"><summary>Will I learn how the project works?</summary><p>Yes. We walk you through the design, parts and code so you can explain it yourself.</p></details>
+        <details class="reveal"><summary>How long does a project take?</summary><p>It depends on the size and parts needed. We give you a timeline before starting.</p></details>
+        <details class="reveal"><summary>How much does it cost?</summary><p>Each project is quoted separately after we understand what you need.</p></details>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="container grid grid-2">
+        <div class="reveal">
+          <h2>Let's build your project</h2>
+          <p class="muted">Fill in the form and send it to us on WhatsApp or email.</p>
+          <ul class="contact-list">
+            <li>📞 <a id="phoneLink" href="tel:+917878425869">+91 78784 25869</a></li>
+            <li>✉️ <a id="emailLink" href="mailto:nexoraprojectlabs@gmail.com">nexoraprojectlabs@gmail.com</a></li>
+            <li>📍 <span id="addressText">Nadi Ka Phatak, Jaipur, Rajasthan</span></li>
+          </ul>
+        </div>
+        <form class="card form reveal" id="contactForm">
+          <label>Your name<input name="name" type="text" required autocomplete="name"></label>
+          <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+          <label>Project type
+            <select name="type"><option>School project</option><option>College project</option><option>Industrial project</option></select>
+          </label>
+          <label>Tell us about it/Related link of project <textarea name="message" rows="4" required></textarea></label>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit" value="whatsapp">Send on WhatsApp</button>
+            <button class="btn btn-ghost" type="submit" value="email">Send by email</button>
+          </div>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Nexora Project Labs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
